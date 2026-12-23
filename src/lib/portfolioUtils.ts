@@ -129,6 +129,7 @@ export interface TransactionInput {
 const CRYPTO_SYMBOLS = new Set([
   'BTC', 'ETH', 'SOL', 'XRP', 'ADA', 'DOGE', 'DOT', 'LINK', 'AVAX', 'MATIC',
   'LTC', 'BNB', 'USDT', 'USDC', 'UNI', 'AAVE', 'SHIB', 'XLM', 'TRX', 'TON',
+  'XNO',
 ]);
 
 /** Infers an asset class for a symbol (e.g. BTC → crypto) when a transaction
